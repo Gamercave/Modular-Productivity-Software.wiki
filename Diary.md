@@ -1,8 +1,8 @@
-> ## June 2023
-> > 1 diary To populate Here - needs anonymising
-> ## July 2023
-> > ### 23-07-06
-> > The meeting started with an affirmation of recording being a good choice as well as noting that the recording default disappears over 30 days. The fact no meetings with project supervisor are in person necessarily is a good contributor to this arrangement.
+## June 2023
+1 diary To populate Here - needs anonymising
+## July 2023
+### 23-07-06
+The meeting started with an affirmation of recording being a good choice as well as noting that the recording default disappears over 30 days. The fact no meetings with project supervisor are in person necessarily is a good contributor to this arrangement.
 
 We then moved onto language choice with the end result being that we both agree my decision on Java is a good one, although swift has its advantages, mostly making device interoperability much easier and a multitude of apples api's being potentially useful the fact of testing came to be key and as i do not have a high enough quantity of apple devices to truly tell what the UX will be this is ultimately what ruled in Java favour, with its other benefits mostly coming to prior experience.
 
