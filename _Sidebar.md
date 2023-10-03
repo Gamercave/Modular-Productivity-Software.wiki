@@ -6,3 +6,6 @@
 - Test
   - Test
 
+***
+
+# [Diary](https://github.com/Gamercave/Modular-Productivity-Software/wiki/Diary)
