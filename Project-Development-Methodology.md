@@ -1,1 +1,3 @@
-Test for future
+## Agile Approach 
+### Reasoning
+Agile is a necessity for a project such as this due to the fact it is largely a UX project and therefore any section of the project may not necessarily be finished at any time for example a feature request may come in late on requesting the ability to change an aspect of how modules are adjusted and therefore its not feasible to say the code for a module will be done by X date and therefore an agile approach is needed  
