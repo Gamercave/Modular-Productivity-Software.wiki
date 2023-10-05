@@ -197,7 +197,7 @@ At this point i was due to apply for FYP and chose to attempt to form some sort 
 This made me decide to produce a productivity suite that is highly customisable as my FYP, my next goal was to find a tutor to accept this. 
 
 [7] I had a meeting with a tutor who I knew relatively well, and I thought would have a strong interest and discussed the idea, my assumptions were correct. This tutor not only liked the idea immediately, however also saw the ethos immediately and latched onto that being the important part. The project was accepted.
-## Initial Development.
+### Initial Development.
 From this point on the project was underway, however had a slow start between then and the September start due to myself working and having other commitments, throughout this time there were a number ideas thought of and a meeting to discuss them[8]
 ### Language Choice. 
 Choice of language was discussed here, and the argument lay between Swift[9] and Java[10]. swift had the advantage of platform support and the platforms' user base, a large degree of the productivity gurus of today use apple's eco System, and a productivity suite that appeals to them and works across multiple devices would have been a great for market value from the get go, however the issue with swift was largely experience and practicality based. I had no experience with the language[11] and the ability for testers to be gained relied on them having an apple device, massively limiting my access to testers. for these reasons i made the decision to go with java as the underlying technology 
