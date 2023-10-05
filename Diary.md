@@ -172,3 +172,69 @@ Agreed that it is almost univesally done poorly and a better job could be done a
 [2]: I have yet to decide if this should be a separate repository from the project itself as the development process is intrinsic to the product itself however ultimately serves the purpose of university course work
 [3]: this is counteracted a bit by security however im sure a method can be found.
 [4]: this could be discussed with another member of unviersity staff more familiar with security measures 
+
+# Summarisation so Far
+## What this review Contains 
+This Monthly Review Consists of all things worked on prior to its date, including but not limited to:
+- [[1A Monthly Review 23-09-29#Idea Formation|Idea Formation]].
+- [[1A Monthly Review 23-09-29#Initial Development|Initial Development]].
+- [[1A Monthly Review 23-09-29#Decisions Made So Far|Decisions Made So Far]].
+- [[1A Monthly Review 23-09-29#Current Considerations|Current Considerations]].
+## Idea Formation
+### Origin
+The idea was originally started with a request for an app by a friend of a calendar formatted in a certain way and my use of Obsidian.md[1].  Obsidian was my initial suggestion for said friend as it allowed for a high degree of customisability, however the system was to complex for them to handle as it relies on use of MD text and takes a lot of effort to customise effectively[4], it taking myself months to get the system how I liked it with many methods of doing so in between where i started and where i am now. [3]
+
+With Obsidian being out of the question for this friend i started looking into developing a calendar app and that progress is documented in another of my folders and bares little relevance here; other than the fact it was a considered option for my FYP[2], due to the complexity of it. 
+
+This project then developed over the course of my second year in university into being something wider with the calendar idea eventually becoming irrelevant compared to, what I identified by gut at the time, the root of the problem: software has become personal[5] and yet the software industry is failing to meaningfully adapt to this paradigm. With the current efforts being largely limited to do you want dark mode. 
+
+The idea then spread into more of an ethos with customisability at the core with an initial focus on the neurodivergent population as they largely are the ones expressing that software doesn't quite work for them.
+
+At this point i was due to apply for FYP and chose to attempt to form some sort of product with this ethos, in large part this came down to me wanting to produce something intrinsically useful by the end of my degree and it's working well as a portfolio piece. this came in the form of mixing a few ideas I had at the time:
+- swapping applications between spreadsheets and word documents is annoying and not needed. 
+- Customisability is no longer optional, it is key
+- Software has become far too complex to adjust.
+This made me decide to produce a productivity suite that is highly customisable as my FYP, my next goal was to find a tutor to accept this. 
+
+[7] I had a meeting with a tutor who I knew relatively well, and I thought would have a strong interest and discussed the idea, my assumptions were correct. This tutor not only liked the idea immediately, however also saw the ethos immediately and latched onto that being the important part. The project was accepted.
+## Initial Development.
+From this point on the project was underway, however had a slow start between then and the September start due to myself working and having other commitments, throughout this time there were a number ideas thought of and a meeting to discuss them[8]
+### Language Choice. 
+Choice of language was discussed here, and the argument lay between Swift[9] and Java[10]. swift had the advantage of platform support and the platforms' user base, a large degree of the productivity gurus of today use apple's eco System, and a productivity suite that appeals to them and works across multiple devices would have been a great for market value from the get go, however the issue with swift was largely experience and practicality based. I had no experience with the language[11] and the ability for testers to be gained relied on them having an apple device, massively limiting my access to testers. for these reasons i made the decision to go with java as the underlying technology 
+
+#### Scope and MVP Discussion
+This by far has been my personal worry with this project and one my tutor has consistently assured me isn't a problem. The discussion of an MVP revolved around this statement 'a text editor which is modular in UI layout and ***accessible*** in some way.'. The bolding of the word accessible both derailed the topic at hand and gave me a clear path forward, what do **I** mean by accessible and what does the industry mean by accessible. which lead to research papers being sought after to describe the term and how to implement it[12]. Here we discussed how the opening to the report could pretty much be a small research project onto itself about defining accessibility in a software sense could easily use 1000 words if not more.
+
+#### Research Approach 
+The research[13] then started and whilst it was slow to start I believe this to be due to a lack of papers on the subject matter, the majority are old and foundational however not current nor deal with the issues i had at their core, this issue persisted into the current day
+
+in terms of primary research the plan was at this point to create a focus group of neurodiverse individuals and use this group to test ideas and functionality and continuously request feedback using that to inform requirements and development. this became a problem with ethics due to the fact that targeting  'vulnerable groups – individuals with physical disabilities, mental health disabilities/ill health, individuals with learning difficulties, prisoners/detained persons, people over 65 years of age, and/or pregnant women;' was not permitted which led to some worries. [14]
+
+## Decisions Made So Far
+- Language: Java
+- MVP: Modular system with some modules - most likely text edditor.
+- Using GIT hub for documentation AND version control 
+- Agile Methodology - Actually agile not agile and then end up using waterfall - possible prototype method
+- Journalling Everything
+
+## Current Considerations.
+- Research approach - Possibility between survery and then focus group or usability testing or autoethnography - leaning towards the latter[15]
+- Security - this is a large concern due to the data a user may want to store inside the application.
+- The lack of perceivable papers which are relevant - Richard is looking into this for me 
+- Management System use of an agile style 
+## Footnotes 
+[1]:https://obsidian.md
+[2]: The coursework this application was in part made for.
+[3]: Look at daily notes as an example of how wildly this shifted, as well as notes for different uni years to see evidence for this 
+[4]: My weekly review template is a good place to see this
+[5]: could do with some evidence for this statement
+[6]: this was before the purchase of twitter now known as X and Elon Musk deciding he wanted it to be an everything app
+[7]: My notes for this are non existent which means this is largely from memory
+[8]: Meeting Dated 23-07-06 which notes, transcript and video are available: [[23-07-06]],  [[23-07-06 FYP Discussion Transcript.pdf]] and via Teams
+[9]: https://www.apple.com/uk/swift/
+[10]: https://www.java.com/en/
+[11]: Beyond Playing Around a bit 
+[12]: this will be discussed in [[1A Monthly Review 23-09-29#Current Considerations.|Current Considerations]]
+[13]: Documented in [[Google Scholar Search Terms and results]]
+[14]: Discussed further in [[1A Monthly Review 23-09-29#Current Considerations.|Current Considerations]]
+[15]: auto-ethnography seems promising from a workload balance as Jo (CS3ID tutor & head of ethics) has stated no ethics application would be needed. On top of this with the aim of ultimate customisability individual input 'Shouldn't' matter[1], However the proof of market space for the 'product' would also be invaluable i believe doing some sort of market testing would also be key on top of research to prove the products relevancy, although development for an individual – in this case myself - is not invalid it definitively goes against the ethos of the project.
