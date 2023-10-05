@@ -222,7 +222,9 @@ in terms of primary research the plan was at this point to create a focus group 
 - Security - this is a large concern due to the data a user may want to store inside the application.
 - The lack of perceivable papers which are relevant - Richard is looking into this for me 
 - Management System use of an agile style 
+
 ## Footnotes 
+
 - [1]:https://obsidian.md
 - [2]: The coursework this application was in part made for.
 - [3]: Look at daily notes as an example of how wildly this shifted, as well as notes for different uni years to see evidence for this 
