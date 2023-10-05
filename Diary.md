@@ -41,3 +41,13 @@ Accessibility refers to someone's ability to use a piece of software or other ut
 
 ##### 2nd draft
 Accessibility is providing usability for a user with a need usually related to disability however it also usually helps the non disabled community 
+### 23-09-21
+So i started a look into how to make a basic text editor in java and it basically just isn't an issue to make the text editor so the difficulty is going to come from laying it out and adding modules 
+
+#### Issue i have noticed
+Spell check will be a pain in the ass - do I add curse words, do i include international languages, adding to dictionary vs ignore - usually i find this experience to be difficult why ? 
+#### Issues / Possible features
+- Feature Request - code Editor - syntax highlighting use of MD? 
+- MD vs Plain text consideration for making things like lists and bold text might be easier ? but basically depends on how MD rendering works
+- Plain text argument obsidian uses could also be good here from a maintenance standpoint 
+- Security? What information is stored within a note taking app / file should it be encrypted - business / personal data 
