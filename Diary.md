@@ -50,4 +50,85 @@ Spell check will be a pain in the ass - do I add curse words, do i include inter
 - Feature Request - code Editor - syntax highlighting use of MD? 
 - MD vs Plain text consideration for making things like lists and bold text might be easier ? but basically depends on how MD rendering works
 - Plain text argument obsidian uses could also be good here from a maintenance standpoint 
+- Security? What information is stored within a note taking app / file should it be encrypted - business / personal data
+
+### Tutor Meeting Email sent on 23-09-26
+
+I thought id send my ideas for Friday's meeting to allow you to prepare if you so wish, however half an hour may not be enough to comprehensively cover everything below if you feel like we need to extend or reschedule that should be fine for me. 
+
+Secondly I'm going to format this email as bullet pointed and new line per new point just to make it easier for myself to read, I hope it's helpful for you too.
+
+I also was hoping that Friday's meeting could be in person - just allows for a bit more flow in collaboration rather than having to worry about sharing screens - and i should be on campus anyway
+
+This email has been redrafted a few times, so apologies for grammatical mistakes and repeats if there are any, as It's also been used to planning and organisation exercise.
+
+#### Some Good News
+
+(2 HCI MODULES) have allowed the people on the waiting list onto the module therefore that content should help a lot with my FYP
+
+#### Important Things
+This is mostly listed in order of importance, however all of which are what i consider to be fairly urgent issues
+
+#### Ethics Approval
+
+As you're aware the aim was to be applying for an ethics application in the first week however due to the issues we've run into I dare say that is no longer possible as I now need to rethink my research methodology. the urgency on this is the speed at which i probably need to apply ideally i want to have a definitive plan of what i'm applying for by the end of the meeting as a number one concern. 
+
+From what I am gathering from your email, the university's concern is the targeting of individuals with disabilities for research due to potential damage, my question then is the following:
+
+If I were to restructure the research approach to be one of a general survey of many people, (relative to the amount of time I have) and then form a focus group of people with specific issues in the productivity and word processing space, from that survey and do not focus on any disability they may have but instead their issues with word processing and productivity software this would be fine ?
+
+This is a thought I had as i sort of jumped the gun assuming it's the disabled community with these issues, but there are probably more issues in the wider user-base.
+
+I gather this would have to be really well documented on the selection of focus group participants, but in all the approach should be fine unless i'm explicitly required to ensure participants do not fall into the groups that are not allowed 
+
+#### Project Definition forum
+
+The form is going to require me to develop a list of rudimentary requirements from my understanding right now and present that as my objectives, these currently exist as:
+- Produce a productivity suite within a single application
+- an incredibly high degree of customisability 
+- ensure that the UI is simple and accessible 
+- produce open source documentation to allow people to produce their own modules to increase accessibility and usability. 
+These will obviously break down into some rather detailed goals, im un sure as to how much detail is going to be expected here.
+
+A worry i have is the phrasing of the deliverable as a productivity suite when MVP is a word processor, and I dare say this is going to be a tough goal given the others are so theoretically dense. 
+
+Project originality to me is the fact that its not new its just not been done right, the originality comes from building it to be accessible and taking into account all the things we have learned in the past 30 years rather than being concerned with backwards compatibility - sort of take the apple approach, i think this topic on its own can be a long form discussion in the actual report and im unsure of how to write it for a definition form
+
+in terms of a timetable i have decided to use an iterative approach with 
+- phase 1 being producing a text editor with space for modules 
+- phase 2 being producing some modules and the editable functionality 
+- phase 3 being a repeating phase of adding functionality
+Phase 3 will essentially be a pre deployment maintenance phase to act as a proof for the maintenance plan and also allows me to work on the plan - part of this will be producing the rest of productivity suite modules 
+
+with the report and research being done continuously throughout i want to run this as a development department where i am doing every job including design ect so at no one point will it really ever be considered done
+
+#### Research discussion
+I am struggling to find recent relevant papers most recent papers focus on E learning and therefore are only relevant in small parts, the papers i'm finding to be the most cited and relevant appear to be from the late 90s where physical access needed were considered without considering learning disabilities heavily if at all.
+
+A bit of good news is that all the papers i have read basically conclude that any accessibility help is good for everyone as many tools we use day to day were originally created to help disabled individuals this may help me switch angles to focus less on disabled people and into general usability - and makes me think this may also be the better approach 
+
+
+#### Autoethnography Discussion research then populate this 
+
+#### Less Urgent stuff
+##### Java Accessibility turns out to have been the correct choice 
+Upon researching i discovered a rather large paper by sun micro systems which discusses how good Java has been in the accessibility space and have produced a module the documentation i have listed below in case you're interested 
+
+https://docs.oracle.com/en/java/javase/20/access/java-accessibility-overview.html#GUID-17F9FD40-E191-41CE-BCF9-D956F1EF5111
+
+##### Multiple courses, one application
+I'm fairly certain this will be a no however i thought it was worth raising. The short of it is can I submit a Java application built for CS3MD for CS3FYP / use work from either to help the other if the brief for CS3MD fits, I'm fairly sure the university considers this self plagiarism but i'm sure you have the knowledge to give this a quick answer rather than me chasing it.
+
+#####  CS3SPM Ideas
+Within the first lecture there were a number of ideas.  a large focus was placed on awareness and review. This has made me decide to produce a monthly review of progress on the software to be used as pointers for the report or just to be self-aware. taking place after the last Friday meeting of each month - so this meeting will be one of them and i dare say the length of this email and our former emails has done a lot of that for me. 
+
+##### Review Diary work
+I'd appreciate you taking a look at the current diary-ing work for this project and giving any tips you have to make them more useful 
+
+##### Some feature requests / considerations i would like your input on
+ - Feature Request - code Editor - syntax highlighting  
+- Plain text argument - (paragraph at the bottom to not interrupt the flow of this list )
 - Security? What information is stored within a note taking app / file should it be encrypted - business / personal data 
+- implementing spell check in such a way where it is customisable and also language supportive ?
+
+So plain text is ideal to reduce maintenance issues as if the application becomes untenable to maintain users do not loose information / data merely have to migrate it, which given the depth of information users may store in the application this is probably a really important consideration to have, however when it comes to implementing other productivity suite options i think this may cause problems which is were the use of mark down may peak my interest as mark down could be used to render the same plain text as different things contextually but all you're ever looking at is a plain text document, which would allow for a very easy embedding of content within documents, however it also makes the accessibility angle harder  
