@@ -25,10 +25,10 @@ we also discussed writing tests first therefore [[Intro To Test Driven Developme
 recommendation of InteliJ was also given as an IDE
 ### 23-09-18
 ## Plan
-	The plan for today is to do a large amount of fyp work including:
-	 - drafting and refining a definition of accessibility through reading research papers
-         - Creating a module page for FYP -  one of my blackboard esc local obsidian pages
-	 -  having a thorough read through of the FYP blackboard page and populating the obsidian page \ calendar with anything I need to 
+The plan for today is to do a large amount of fyp work including:
+ - drafting and refining a definition of accessibility through reading research papers
+ - Creating a module page for FYP -  one of my blackboard esc local obsidian pages
+ -  having a thorough read through of the FYP blackboard page and populating the obsidian page \ calendar with anything I need to 
 ## Problem Faced
 So i ran into an issue whilst reading through ethics guidelines of ethics where it explicitly states 
 **We are not approving any undergraduate projects which involve any of the following**:
