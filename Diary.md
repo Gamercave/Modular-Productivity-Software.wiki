@@ -232,7 +232,7 @@ in terms of primary research the plan was at this point to create a focus group 
 - [5]: could do with some evidence for this statement
 - [6]: this was before the purchase of twitter now known as X and Elon Musk deciding he wanted it to be an everything app
 - [7]: My notes for this are non existent which means this is largely from memory
-- [8]: Meeting Dated 23-07-06 which notes, transcript and video are available: 23-07-06 - and via teams
+- [8]: Meeting Dated 23-07-06 which notes, transcript and video are available: 23-07-06  and via teams
 - [9]: https://www.apple.com/uk/swift/
 - [10]: https://www.java.com/en/
 - [11]: Beyond Playing Around a bit 
