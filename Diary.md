@@ -8,7 +8,7 @@ We then moved onto language choice with the end result being that we both agree 
 
 We then moved onto discussion of what an MVP looks like, this was already clearly stated in an email I had sent to my Tutor as the following: 'a text editor which is modular in UI layout and ***accessible*** in some way.'. with accessible being the focus as it is not a clearly defined term in a scientific sense, instead is the result of social sciences. this gave the clear path of research to go down. this convocation then went down the route of defining 'accessible' and what that term means. With a clear decision that a major component, a 1000 words or more, should be defining what accessible means as the point for success criteria. 
 
-Research was clearly the next path to go down, there were multiple avenues I wanted to go down in order to define 'accessible'. This mainly focussed around forming groups of individuals with accessibility needs to act as a quasi client. My Tutor pointed out how important secondary sources to back up my data is and therefore talked through the research process. via using Google Scholar and iteratively revising search term whilst keeping documentation of search terms, which will be noted in [[Google Scholar Search Terms and results|this document]], I can essentially gather a big list of papers and then read the most relevant ones. which helps support my claims and will give context to what i am saying for any 2nd marker.
+Research was clearly the next path to go down, there were multiple avenues I wanted to go down in order to define 'accessible'. This mainly focussed around forming groups of individuals with accessibility needs to act as a quasi client. My Tutor pointed out how important secondary sources to back up my data is and therefore talked through the research process. via using Google Scholar and iteratively revising search term whilst keeping documentation of search terms, which will be noted in Google Scholar Search Terms and results, I can essentially gather a big list of papers and then read the most relevant ones. which helps support my claims and will give context to what i am saying for any 2nd marker.
 
 
 we then dealt with ethics applications which is essentially going to be long and drawn out revisions to try and get it to a point where it will be accepted but there shouldn't be too much of an issue as long as risks such as power dynamics are considered, it should also be speedy if I'm able to apply on the first day of term as many others will only just be looking at ethics applications if looking at all. However, this process does need to be started sooner rather than later as UX testing will also be a major point and will cover the majority of my testing.
@@ -176,10 +176,10 @@ Agreed that it is almost univesally done poorly and a better job could be done a
 # Summarisation so Far
 ## What this review Contains 
 This Monthly Review Consists of all things worked on prior to its date, including but not limited to:
-- [[1A Monthly Review 23-09-29#Idea Formation|Idea Formation]].
-- [[1A Monthly Review 23-09-29#Initial Development|Initial Development]].
-- [[1A Monthly Review 23-09-29#Decisions Made So Far|Decisions Made So Far]].
-- [[1A Monthly Review 23-09-29#Current Considerations|Current Considerations]].
+- Idea Formation
+- Initial Development.
+- Decisions Made So Far
+- Current Considerations
 ## Idea Formation
 ### Origin
 The idea was originally started with a request for an app by a friend of a calendar formatted in a certain way and my use of Obsidian.md[1].  Obsidian was my initial suggestion for said friend as it allowed for a high degree of customisability, however the system was to complex for them to handle as it relies on use of MD text and takes a lot of effort to customise effectively[4], it taking myself months to get the system how I liked it with many methods of doing so in between where i started and where i am now. [3]
