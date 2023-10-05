@@ -164,7 +164,7 @@ Maintainability is key, this is a piece of software on which people may become d
 #### Security
 This is a large spanning issue which includes work load issues as well as security liability and user best practices and the user not always doing that, this is an issue i am firmly entrenched in the fact some approach has to be taken however im not sure what approach should be[4]
 
-### Spell check
+#### Spell check
 Agreed that it is almost univesally done poorly and a better job could be done and should definitely be on the road map some where 
 
 
