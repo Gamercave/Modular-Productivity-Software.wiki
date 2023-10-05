@@ -180,8 +180,8 @@ This Monthly Review Consists of all things worked on prior to its date, includin
 - [[1A Monthly Review 23-09-29#Initial Development|Initial Development]].
 - [[1A Monthly Review 23-09-29#Decisions Made So Far|Decisions Made So Far]].
 - [[1A Monthly Review 23-09-29#Current Considerations|Current Considerations]].
-# Idea Formation
-## Origin
+## Idea Formation
+### Origin
 The idea was originally started with a request for an app by a friend of a calendar formatted in a certain way and my use of Obsidian.md[1].  Obsidian was my initial suggestion for said friend as it allowed for a high degree of customisability, however the system was to complex for them to handle as it relies on use of MD text and takes a lot of effort to customise effectively[4], it taking myself months to get the system how I liked it with many methods of doing so in between where i started and where i am now. [3]
 
 With Obsidian being out of the question for this friend i started looking into developing a calendar app and that progress is documented in another of my folders and bares little relevance here; other than the fact it was a considered option for my FYP[2], due to the complexity of it. 
