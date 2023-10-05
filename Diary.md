@@ -234,7 +234,7 @@ in terms of primary research the plan was at this point to create a focus group 
 [9]: https://www.apple.com/uk/swift/
 [10]: https://www.java.com/en/
 [11]: Beyond Playing Around a bit 
-[12]: this will be discussed in [[1A Monthly Review 23-09-29#Current Considerations.|Current Considerations]]
-[13]: Documented in [[Google Scholar Search Terms and results]]
-[14]: Discussed further in [[1A Monthly Review 23-09-29#Current Considerations.|Current Considerations]]
+[12]: this will be discussed in Current Considerations
+[13]: Documented in Google Scholar Search Terms and results
+[14]: Discussed further in Current Considerations
 [15]: auto-ethnography seems promising from a workload balance as Jo (CS3ID tutor & head of ethics) has stated no ethics application would be needed. On top of this with the aim of ultimate customisability individual input 'Shouldn't' matter[1], However the proof of market space for the 'product' would also be invaluable i believe doing some sort of market testing would also be key on top of research to prove the products relevancy, although development for an individual – in this case myself - is not invalid it definitively goes against the ethos of the project.
