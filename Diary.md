@@ -24,14 +24,20 @@ we also discussed writing tests first therefore [[Intro To Test Driven Developme
 
 recommendation of InteliJ was also given as an IDE
 ### 23-09-18
-## Plan
+#### Plan
 The plan for today is to do a large amount of fyp work including:
  - drafting and refining a definition of accessibility through reading research papers
  - Creating a module page for FYP -  one of my blackboard esc local obsidian pages
  -  having a thorough read through of the FYP blackboard page and populating the obsidian page \ calendar with anything I need to 
-## Problem Faced
+#### Problem Faced
 So i ran into an issue whilst reading through ethics guidelines of ethics where it explicitly states 
 **We are not approving any undergraduate projects which involve any of the following**:
 - vulnerable groups – individuals with physical disabilities, mental health disabilities/ill health, individuals with learning difficulties, prisoners/detained persons, people over 65 years of age, and/or pregnant women;
 
 My tutor is currently dealing with this and has told me to continue, and we may have to revise the plan somewhat, this may help in the long run as it lets me focus on modularity and open source ness rather than disability. This will probably somewhat alter my definition of accessibility to focus less on disability and more on usability.
+#### Rudimentary Accessibility Draft
+##### First Draft of accessibility Definition 
+Accessibility refers to someone's ability to use a piece of software or other utility without being hindered by any disability or distinct lack of usability awareness from the software developer 
+
+##### 2nd draft
+Accessibility is providing usability for a user with a need usually related to disability however it also usually helps the non disabled community 
