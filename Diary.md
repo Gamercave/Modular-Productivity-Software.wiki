@@ -223,18 +223,18 @@ in terms of primary research the plan was at this point to create a focus group 
 - The lack of perceivable papers which are relevant - Richard is looking into this for me 
 - Management System use of an agile style 
 ## Footnotes 
-[1]:https://obsidian.md
-[2]: The coursework this application was in part made for.
-[3]: Look at daily notes as an example of how wildly this shifted, as well as notes for different uni years to see evidence for this 
-[4]: My weekly review template is a good place to see this
-[5]: could do with some evidence for this statement
-[6]: this was before the purchase of twitter now known as X and Elon Musk deciding he wanted it to be an everything app
-[7]: My notes for this are non existent which means this is largely from memory
-[8]: Meeting Dated 23-07-06 which notes, transcript and video are available: [[23-07-06]],  [[23-07-06 FYP Discussion Transcript.pdf]] and via Teams
-[9]: https://www.apple.com/uk/swift/
-[10]: https://www.java.com/en/
-[11]: Beyond Playing Around a bit 
-[12]: this will be discussed in Current Considerations
-[13]: Documented in Google Scholar Search Terms and results
-[14]: Discussed further in Current Considerations
-[15]: auto-ethnography seems promising from a workload balance as Jo (CS3ID tutor & head of ethics) has stated no ethics application would be needed. On top of this with the aim of ultimate customisability individual input 'Shouldn't' matter[1], However the proof of market space for the 'product' would also be invaluable i believe doing some sort of market testing would also be key on top of research to prove the products relevancy, although development for an individual – in this case myself - is not invalid it definitively goes against the ethos of the project.
+- [1]:https://obsidian.md
+- [2]: The coursework this application was in part made for.
+- [3]: Look at daily notes as an example of how wildly this shifted, as well as notes for different uni years to see evidence for this 
+- [4]: My weekly review template is a good place to see this
+- [5]: could do with some evidence for this statement
+- [6]: this was before the purchase of twitter now known as X and Elon Musk deciding he wanted it to be an everything app
+- [7]: My notes for this are non existent which means this is largely from memory
+- [8]: Meeting Dated 23-07-06 which notes, transcript and video are available: 23-07-06 - and via teams
+- [9]: https://www.apple.com/uk/swift/
+- [10]: https://www.java.com/en/
+- [11]: Beyond Playing Around a bit 
+- [12]: this will be discussed in Current Considerations
+- [13]: Documented in Google Scholar Search Terms and results
+- [14]: Discussed further in Current Considerations
+- [15]: auto-ethnography seems promising from a workload balance as Jo (CS3ID tutor & head of ethics) has stated no ethics application would be needed. On top of this with the aim of ultimate customisability individual input 'Shouldn't' matter[1], However the proof of market space for the 'product' would also be invaluable i believe doing some sort of market testing would also be key on top of research to prove the products relevancy, although development for an individual – in this case myself - is not invalid it definitively goes against the ethos of the project.
