@@ -132,3 +132,43 @@ I'd appreciate you taking a look at the current diary-ing work for this project 
 - implementing spell check in such a way where it is customisable and also language supportive ?
 
 So plain text is ideal to reduce maintenance issues as if the application becomes untenable to maintain users do not loose information / data merely have to migrate it, which given the depth of information users may store in the application this is probably a really important consideration to have, however when it comes to implementing other productivity suite options i think this may cause problems which is were the use of mark down may peak my interest as mark down could be used to render the same plain text as different things contextually but all you're ever looking at is a plain text document, which would allow for a very easy embedding of content within documents, however it also makes the accessibility angle harder  
+
+### 23-09-29 Tutor Meeting Notes
+In order of Email sent
+
+Modules are brilliant that im on they do a lot of the educational work for me.
+
+#### Ethics Aproval
+The method described in The email sent for the 23-09-29 meeting works well and if anything may be better than  auto-ethnography as it enables a wider range of people, however auto-ethnography would leader to a wider depth of knowledge into why the issue is needed. I'm undecided on which method to take, auto-ethnography seems promising from a workload balance as the head of ethics has stated no ethics application would be needed. On top of this with the aim of ultimate customisability individual input 'Shouldn't' matter[1], However the proof of market space for the 'product' would also be invaluable i believe doing some sort of market testing would also be key on top of research to prove the products relevancy, although development for an individual – in this case myself - is not invalid it definitively goes against the ethos of the project.
+
+#### Project Definition form
+The only issue that was present here is describing time table due to development methodology, it is fundamentally an agile approach and has to remain so, therefore writing deadlines will be difficult as the project is not only likely to but should evolve, Therefore describing the development methodology in some depth here with some loose deadlines should suffice. In terms of requirements they are rather fundamental and will need to evolve as the idea becomes more concrete. in terms of scope the modularity and word processing is more than enough scope and phrasing it as a productivity suite / system is more suitable as the main crux of the project is producing the system and not any particular module. 
+
+#### Research
+The hunt for relevant papers has been difficult and if anything this serves me well as it clearly outlines a gap in the 'Market'. My tutor is going to take a look for some papers and ensure that this is the case and that i'm not just missing them.
+#### Java Accessibility
+looks useful however further reading into needed no concrete information yet.
+
+#### Multiple Modules one application
+Not addressed in meeting however was addressed by relevant module tutor in her lecture this is not feasible and would be penalised 
+
+#### Project Management Ideas
+This section on its own is a whole lot of work that needs to be written, this document is part of that however management process needs to be incredibly well documented due to the style of the project therefore it is my intent to start a GIT page in the next week containing a number of living documents including management ethos and requirements. This allows for a change log and for it to be reviewed later on by staff[2]
+
+#### Code Editor
+on its own this was considered complex however upon mentioning the fact it works for me to be able to test the product via use it became more appealing and its merits were seen, this is a firm on the fence aspect however i believe this comes down to me actively using the product rather than it having a code editor and other methods could be used to achieve this, eg writing the report – as long as back-ups are incredibly well-kept – this probably means spamming my tutors email.
+
+#### Plain Text Argument
+Maintainability is key, this is a piece of software on which people may become dependant and therefore decides that the output should for all intents and purposes be plain text[3]
+
+#### Security
+This is a large spanning issue which includes work load issues as well as security liability and user best practices and the user not always doing that, this is an issue i am firmly entrenched in the fact some approach has to be taken however im not sure what approach should be[4]
+
+### Spell check
+Agreed that it is almost univesally done poorly and a better job could be done and should definitely be on the road map some where 
+
+
+[1]: this is a dangerous thought process, there is every possibility that i take this approach and then in usability evaluation someone un earths some massive customisability option that i have just missed.
+[2]: I have yet to decide if this should be a separate repository from the project itself as the development process is intrinsic to the product itself however ultimately serves the purpose of university course work
+[3]: this is counteracted a bit by security however im sure a method can be found.
+[4]: this could be discussed with another member of unviersity staff more familiar with security measures 
