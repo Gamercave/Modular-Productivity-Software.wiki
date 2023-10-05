@@ -20,7 +20,7 @@ ultimately when defining accessibility i want someone who both agrees and disagr
 the choice of GITHUB cant be questioned there arnt really any alternatives on the point of marks i should get marks for producing the wiki in both the professionalism and the deliverable section due to how key it is. 
 we also discussed the downside of this being a bcs as if it were a masters my research could be much more extensive.
 
-we also discussed writing tests first therefore [[Intro To Test Driven Development]] needs to be reviewed and requirements need to be developed 
+we also discussed writing tests first therefore Intro To Test Driven Development needs to be reviewed and requirements need to be developed 
 
 recommendation of InteliJ was also given as an IDE
 ### 23-09-18
