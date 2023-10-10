@@ -1,3 +1,6 @@
+# glossary:
+FYP = Final Year Project
+
 ## June 2023
 1 diary To populate Here - needs anonymising
 ## July 2023
@@ -117,9 +120,9 @@ Upon researching i discovered a rather large paper by sun micro systems which di
 https://docs.oracle.com/en/java/javase/20/access/java-accessibility-overview.html#GUID-17F9FD40-E191-41CE-BCF9-D956F1EF5111
 
 ##### Multiple courses, one application
-I'm fairly certain this will be a no however i thought it was worth raising. The short of it is can I submit a Java application built for CS3MD for CS3FYP / use work from either to help the other if the brief for CS3MD fits, I'm fairly sure the university considers this self plagiarism but i'm sure you have the knowledge to give this a quick answer rather than me chasing it.
+I'm fairly certain this will be a no however i thought it was worth raising. The short of it is can I submit a Java application built for Mobile Design Development for Final Year Project / use work from either to help the other if the brief for Mobile Design Devlopment fits, I'm fairly sure the university considers this self plagiarism but i'm sure you have the knowledge to give this a quick answer rather than me chasing it.
 
-#####  CS3SPM Ideas
+#####  Project Management Ideas
 Within the first lecture there were a number of ideas.  a large focus was placed on awareness and review. This has made me decide to produce a monthly review of progress on the software to be used as pointers for the report or just to be self-aware. taking place after the last Friday meeting of each month - so this meeting will be one of them and i dare say the length of this email and our former emails has done a lot of that for me. 
 
 ##### Review Diary work
