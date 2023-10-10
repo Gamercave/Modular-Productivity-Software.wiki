@@ -26,6 +26,7 @@ we also discussed the downside of this being a bcs as if it were a masters my re
 we also discussed writing tests first therefore Intro To Test Driven Development needs to be reviewed and requirements need to be developed 
 
 recommendation of InteliJ was also given as an IDE
+## September
 ### 23-09-18
 #### Plan
 The plan for today is to do a large amount of fyp work including:
