@@ -279,4 +279,5 @@ A brief outline of the requirements has been formed and is awaiting further appr
 - 1000 files each storing 1000 characters should not exceed 500mb EDIT NOTE- values should be based of that of microsoft word/obsidian.md these are place holders.
 
 ## UML Diagrams
+a better image will be added at a later date but here is a basic module idea, will be discussed further in tomorrows meeting 
 ![Class Diagram](https://github.com/Gamercave/Modular-Productivity-Software/assets/100025674/ef826d29-f412-4f92-9bed-ab2a35bace9b)
