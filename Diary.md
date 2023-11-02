@@ -269,7 +269,7 @@ as it is quite large I have yet to read much of it
 Agile is definitively the approach aimed for with some elements of a waterfall approach in the early stages due to a feasibility assessment and requirements elicitation not being the most straight forward thing for a project of this nature, however soon programming should become underway, we are definitely on track to keep pace with the deadlines stated in the project definition form. 
 
 ## Requirements  
-A brief outline of the requirements has been formed and is awaiting further approval 
+A brief outline of current requirements has been formed and is awaiting further development I believe it needs to be expanded naturally over time and made in accordance with requirements elicitation as that occurs, but having a frame work should help it grow naturally over time
 - The software must be scalable, this should be achieved through the modular nature of the software
 - The software's aesthetic must be customisable in all possible ways, not limited to but including colour, shape, opacity, and size
 - the software must not create data that can not be edited, created or viewed outside the software itself.
@@ -279,7 +279,8 @@ A brief outline of the requirements has been formed and is awaiting further appr
 - 1000 files each storing 1000 characters should not exceed 500mb EDIT NOTE- values should be based of that of microsoft word/obsidian.md these are place holders.
 
 ## UML Diagrams
-a better image will be added at a later date but here is a basic module idea, will be discussed further in tomorrows meeting 
+Below is the limited UML diagram I have made so far, I believe it needs to be expanded naturally over time and made in accordance with requirements elicitation as that occurs, but having a frame work should help it grow naturally over time
+a better image will be added at a later date: 
 ![Class Diagram](https://github.com/Gamercave/Modular-Productivity-Software/assets/100025674/ef826d29-f412-4f92-9bed-ab2a35bace9b)
 ## Research applied for
 During the month of October the ethics applications have been made and are ready to submit pending a signature from my tutor, the ethics application pertains to a research method my tutor preposed outlined below.
