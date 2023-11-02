@@ -241,6 +241,44 @@ in terms of primary research the plan was at this point to create a focus group 
 - [10]: [Java Programming Language](https://www.java.com/en/)
 - [11]: Beyond Playing Around a bit 
 - [12]: this will be discussed in Current Considerations
-- [13]: Documented in Google Scholar Search Terms and results
+- [13]: Documented in Google Scholar Sear
+![Class Diagram](https://github.com/Gamercave/Modular-Productivity-Software/assets/100025674/36fb476e-8ae3-4d40-b9f7-3d31de951999)
+ch Terms and results
 - [14]: Discussed further in Current Considerations
 - [15]: auto-ethnography seems promising from a workload balance as head of ethics has stated no ethics application would be needed. On top of this with the aim of ultimate customisability individual input 'Shouldn't' matter, However the proof of market space for the 'product' would also be invaluable i believe doing some sort of market testing would also be key on top of research to prove the products relevancy, although development for an individual – in this case myself - is not invalid it definitively goes against the ethos of the project.
+
+# October Summarisation 
+October has been a month where focus has not been on this project due to health and other priorities therefore little documentation or work has been achieved however meetings and thought have continued to progress the ideas behind the project with some considerations from the previous summary being solved outright 
+
+## September Summary's Considerations.
+- Research approach - Possibility between survery and then focus group or usability testing or autoethnography - leaning towards the latter
+- Security - this is a large concern due to the data a user may want to store inside the application.
+- The lack of perceivable papers which are relevant - Richard is looking into this for me 
+- Management System use of an agile styles
+### Research approach 
+the research approach decided on is a mix of the two with a emphasis on getting rich data from a small group of people and then use of auto-ethnography giving large on going consistent data, this is mainly due to the time it takes to apply for ethics.
+### Security
+the project as a whole can not sustainably be secure and accessible there is a definitive trade of between these two things without developing an entire security system, this lies well outside the scope of the project and therefore is a shelved idea for later in the projects life cycle, post submission for university work, to mitigate the risk this poses documentation on how to encrypt files both in Windows and Mac OS will be written, with an explanation on why its recommended as well 
+### Lack of papers
+there has been one paper found
+titled:
+ - Universal Access in Human-Computer Interaction, Multimodality and Assistive Environment as part of the 13th International Conference, UAHCI 2019 Held as Part of the 21st HCI International Conference, HCII 2019 Orlando, FL, USA, July 26 31, 2019, Proceedings, Part II.
+This paper by no means is a seminal work however again bears some relevance a link will be provided below:
+[link here](https://link.springer.com/book/10.1007/978-3-030-23563-5)
+
+as it is quite large I have yet to read much of it
+### Management
+Agile is definitively the approach aimed for with some elements of a waterfall approach in the early stages due to a feasibility assessment and requirements elicitation not being the most straight forward thing for a project of this nature, however soon programming should become underway, we are definitely on track to keep pace with the deadlines stated in the project definition form. 
+
+## Requirements  
+A brief outline of the requirements has been formed and is awaiting further approval 
+- The software must be scalable, this should be achieved through the modular nature of the software
+- The software's aesthetic must be customisable in all possible ways, not limited to but including colour, shape, opacity, and size
+- the software must not create data that can not be edited, created or viewed outside the software itself.
+- Documentation must remain current and *accessible* and be reviewed regularly, defined by at *minimum* once per year. 
+- The software should be intuitive, measured by the number of mistakes someone makes during their first use of the software being < 20 
+- The software should not be above 1gb in base size EDIT NOTE- values should be based of that of microsoft word/obsidian.md these are place holders.
+- 1000 files each storing 1000 characters should not exceed 500mb EDIT NOTE- values should be based of that of microsoft word/obsidian.md these are place holders.
+
+## UML Diagrams
+![Class Diagram](https://github.com/Gamercave/Modular-Productivity-Software/assets/100025674/ef826d29-f412-4f92-9bed-ab2a35bace9b)
