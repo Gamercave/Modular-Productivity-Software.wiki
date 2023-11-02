@@ -281,3 +281,14 @@ A brief outline of the requirements has been formed and is awaiting further appr
 ## UML Diagrams
 a better image will be added at a later date but here is a basic module idea, will be discussed further in tomorrows meeting 
 ![Class Diagram](https://github.com/Gamercave/Modular-Productivity-Software/assets/100025674/ef826d29-f412-4f92-9bed-ab2a35bace9b)
+## Research applied for
+During the month of October the ethics applications have been made and are ready to submit pending a signature from my tutor, the ethics application pertains to a research method my tutor preposed outlined below.
+### Research method outline
+As the implementation and feel of the software project widely varies dependent on who is asked a method was proposed where an individual is given prompts and asked to draw and annotate the UI they imagine from that prompt, the prompts being based on the project outline and being kept vague allows for requirements elicitation as well as gathering data on what people expect the system to feel and look like. 
+### Research Method
+this is copied from the application itself, the application can not be uploaded here as it contains both mine and tutors personal information and therefore would in element be doxing myself
+
+If you decide to participate, you will be invited to take part in an online interview that will focus on  A series (3) of prompts will be given to outline the purpose of the software e.g. ‘The software is customisable and allows you to move elements around’, at this point you will be requested to sketch and annotate your initial thoughts of how a UI for the software would look, and then asked a few follow up questions, such as ‘Why did you choose x UI element’  The interview is designed to gather people’s intuitive thoughts about how such a UI would look and function.  The interview should take approximately 10-25 minutes of your time.
+
+## the Report
+THe remaining requirements for this term are as follows 
