@@ -241,9 +241,7 @@ in terms of primary research the plan was at this point to create a focus group 
 - [10]: [Java Programming Language](https://www.java.com/en/)
 - [11]: Beyond Playing Around a bit 
 - [12]: this will be discussed in Current Considerations
-- [13]: Documented in Google Scholar Sear
-![Class Diagram](https://github.com/Gamercave/Modular-Productivity-Software/assets/100025674/36fb476e-8ae3-4d40-b9f7-3d31de951999)
-ch Terms and results
+- [13]: Documented in Google Scholar Search Terms and results
 - [14]: Discussed further in Current Considerations
 - [15]: auto-ethnography seems promising from a workload balance as head of ethics has stated no ethics application would be needed. On top of this with the aim of ultimate customisability individual input 'Shouldn't' matter, However the proof of market space for the 'product' would also be invaluable i believe doing some sort of market testing would also be key on top of research to prove the products relevancy, although development for an individual – in this case myself - is not invalid it definitively goes against the ethos of the project.
 
