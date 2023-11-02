@@ -290,5 +290,47 @@ this is copied from the application itself, the application can not be uploaded 
 
 If you decide to participate, you will be invited to take part in an online interview that will focus on  A series (3) of prompts will be given to outline the purpose of the software e.g. ‘The software is customisable and allows you to move elements around’, at this point you will be requested to sketch and annotate your initial thoughts of how a UI for the software would look, and then asked a few follow up questions, such as ‘Why did you choose x UI element’  The interview is designed to gather people’s intuitive thoughts about how such a UI would look and function.  The interview should take approximately 10-25 minutes of your time.
 
-## the Report
-THe remaining requirements for this term are as follows 
+## the rest of the term
+The remaining requirements for this term are as follows 
+
+Research into the problem space
+Submit any necessary ethics applications and where possible preform the research method
+> this is a large element of phase 1 as the problem space is diverse and research avaliblity is low
+producing solid initial requirements
+some simple UML class diagrams
+Setting Methodologies & tests
+Writing as much of the report as possible
+Producing a summary to help with stage 2
+
+### Research into the problem space
+papers at this point have been found and just require reading this should be a non issue
+
+### Submit any necessary ethics applications and where possible preform the research method
+This is partially done as I have now completed one set of ethics applications future ones should be far easier to preform and therefore take far less time to complete and submit, the submitting should be viable however carrying out said research may not be, therefore research may occur over the holidays (December 18th - January 8th) possibly overlapping with the start of phase 2, in any regard I hope to have the focus group formed by the start of phase 2 
+
+### producing solid initial requirements
+Now the first draft of these have been completed developing them over the next few weeks will occur naturally and by December should be solid so I believe myself to be on track here 
+
+### some simple UML class diagrams
+again a first draft has been done and this will defiantly start to be thought about more week on week as they slowly get edited over discussions to form a more realistic looking UML diagram to allow for easier development kick off 
+
+### Setting Methodologies & tests
+In a lot of ways development methodologies have been made over the cause of the last 2 months however I am of firm belief that these need to be written and codified, this will likely occur naturally when I start to draft the report which will be my aim for tomorrow and fist week of the second half term
+
+### Writing as much of the report as possible
+I believed this was an ambitious goal when setting it, and I believe I was correct, there is such a large amount of the report the be written that I don't think im capable at this point in time of making a big dent in it, however this is why its phrased the way it is, I believe a reasonable amount of work can be done and as stated in the previous point it will help fill out a lot of other requirements quite naturally 
+### Producing a summary to help with stage 2
+This should be done fairly easily given the length of this diary so far and bits can be picked from within the diary itself to fill out a summary. overall this is the aspect I am most happy with
+
+## Current Considerations 
+- filling in remaining ethics applications, those being: Widening the scope of the current research approach if it yields fruit, focus group formation - which will likely draw participants from a widened initial interview pool or require multiple ethics applications to gain participants 
+- Reading relevant paper(s)
+- Report Writing - this will likely be the main work load for the remainder of this phase
+- UML diagrams - this should occur naturally 
+- Requirements - this should occur naturally
+- time commitments regarding other modules I am on - coursework is starting to heat up and they will have to take priority if needed
+
+These will be reviewed again at the end of November if not earlier to allow for time management to be easier
+
+## General Note on October
+October was very much a month of collapse for me, i'm unsure as to why however I do feel as if the collapse has helped me regain focus and should allow me to be far more productive for the remainder of the term, however time may be taken by other modules. 
