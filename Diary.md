@@ -335,3 +335,39 @@ These will be reviewed again at the end of November if not earlier to allow for 
 
 ## General Note on October
 October was very much a month of collapse for me, i'm unsure as to why however I do feel as if the collapse has helped me regain focus and should allow me to be far more productive for the remainder of the term, however time may be taken by other modules. 
+
+
+##  October 31st - November 17th
+### Reading week between 4th-12th 
+Reading week was a week where I worked (employment rather than education) therefore overall work was reduced on top of this there was a deadline for another module therefore a large amount of work went into that, therefore the work so far for November has been reduced compared to what it would be 
+
+### Report writing
+on the 3rd of November I started writing the report with the state of it steadily being edited and reviewed mainly focussing on structure and tone. this has been reviewed today (17th November) and currently lies in this state: [(link here)](https://github.com/Gamercave/Modular-Productivity-Software/files/13389849/FYP.Report.pdf) 
+
+#### Feedback: the convocational tone is looked down upon by some academics and therefore could be an issue segregating this section to clearly be written as convocational for a dedicated reason would be a good solution and then beyond this the paper should be written entirely in academic form, although this was the plan the strict adherence to academic writing form I believe to be a floor for the goal of the project due to it reducing accsessability however will be necessary to receive marks. on top of this there are already multiple places in which evidence can be provided and they should be sited and included mainly inaccessible accessibility settings and a few others, tutor is going to provide a noted version for me to edit from.
+
+### Code started
+I started writing basic class integration and considering some technical challenges, mainly that of modules and determining their ID at the moment this consists of a static ID handler class, the code for which was pushed to git on the 14th of November and then further edited on the 15th.
+#### IDs 
+ideas raised include the fact that generating a good Unique ID system is ideal as it would allow a developer to determine where an error may be taking place by use of a unique ID which would be easy to reference when bug fixing and therefore this is key to the project overall. the current system being discussed includes the use of character, number, character ... in the form where A would be the first module created, and A1 would be its first child, A1A would be that modules first child so on so forth. the benefit of this is being able to tell exactly where a given module is, and maintain readability and uniqueness as A11A is clearly the 11th child of the first modules child and could not be read as anything else - this claim may be arduous however I have yet to see a fault other than length. 
+
+
+#### Locational and Functional parent
+if a module is located outside of its functional parents e.g a play pause button for an mp3 player placed next to word count. this module would then need to have two parents a locational parent for being deleted if its locational container were deleted and a functional parent for if its function was deleted, this creates issues when it comes to referencing and then where that functionality goes, or weather it is deleted and requires you to replace it, this is currently being considered 
+
+#### Global Modules
+a current question is weather a global list of modules is needed at all, whilst it would be helpful it would make deletion of a module a somewhat complex process of deleting it from all of its locations. a function for delete module would probably need to exist to handle this.
+
+### Ethics applications
+
+the initial application was rejected for lack of reason provided to answers, this has been reviewed by me and is now being checked by a tutor, at which point it will be edited further and or resubmitted
+
+over the next week my intent is to draft the ethics applications for both survey and focus group, so interested parties from the survey will have the option to join a focus group granting I have permission for both, this will then be reviewed and sent of same as the last application. 
+
+### term 1 report
+the term 1 report will consist of the report written so far with a link to the git repository explaining that this diary exists and comments on all the work done so far, it is largely a check of what work has been done rather than anything marked and therefore I am not worried about it in the slightest
+
+### Current Considerations
+- term 1 report - not an issue as what gets submitted will be whatever exists at the time
+- ethics applications - both submitted by eod Friday 1st December ideally earlier 
+- technical considerations as outlighned above
