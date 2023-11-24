@@ -372,3 +372,17 @@ the term 1 report will consist of the report written so far with a link to the g
 - term 1 report - not an issue as what gets submitted will be whatever exists at the time
 - ethics applications - both submitted by eod Friday 1st December ideally earlier 
 - technical considerations as outlighned above
+
+## November 24th
+
+### Technical considerations
+after doing some more development work concerns outline around the amount of deletions / edits that would need to be made somewhat shown in the diagram below.
+![image](https://github.com/Gamercave/Modular-Productivity-Software/assets/100025674/ab0b5206-c6cb-44e9-ae61-54a4d5278f12)
+from this a checkbox menu will be needed rather than individual dialog boxes as discussed in the previous weeks meeting. onto o this having a global setting to preset this menu greatly reduces user choice required, another factor to consider is the name of modules populated one option being including the file path of the previous 2 elements and itself to distinguish between this module and another of the same type as well as letting the user rename a module.
+
+### Meeting on the 15th canceled 
+Meeting for the 15th December has been cancelled to allow for time to work on modules and take a break before xmas rush, essentially FYP work will halt between 15th December and January 22nd or there about, this is due to other coursework having deadlines and needing to take up my time. 
+
+### Ethics applications
+the ones that have been redrafted will be reviewed and sent my way shortly, then submitted
+the ones for the survey and interview of more general public are about to be drafted and then hopefully reviewed.
