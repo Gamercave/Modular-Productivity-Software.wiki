@@ -386,3 +386,6 @@ Meeting for the 15th December has been cancelled to allow for time to work on mo
 ### Ethics applications
 the ones that have been redrafted will be reviewed and sent my way shortly, then submitted
 the ones for the survey and interview of more general public are about to be drafted and then hopefully reviewed.
+
+## 1st December Note
+this week has consisted of redrafting ethics applications which I will submit today hoping that they are accepted I should be all good 
